@@ -1,5 +1,5 @@
 # Documentation for the various Integer Sequence (IntSeq) nodes and their options.
-* IntSeq Image
-* IntSeq Plotter
-* IntSeq Sigmas
-* IntSeq Wave
+* [IntSeq Image](https://github.com/StarfighterLily/ComfyUI-IntSeq/wiki/IntSeq-Image)
+* [IntSeq Plotter](https://github.com/StarfighterLily/ComfyUI-IntSeq/wiki/IntSeq-Plotter)
+* [IntSeq Sigmas](https://github.com/StarfighterLily/ComfyUI-IntSeq/wiki/IntSeq-Sigmas)
+* [IntSeq Wave](https://github.com/StarfighterLily/ComfyUI-IntSeq/wiki/IntSeq-Wave)
