@@ -9,8 +9,7 @@ Height - specify the height of the image
 Sequence - really shouldn't need to tell you at this point ;)
 ***
 Method - how the sequence should be visualized
-* RGB - each value is a pixel, color determined by color_offset, starting from the top-left corner. Sequences shorter than pixel range will be repeated to fill the image.
-* Grayscale - same as RGB without the color
+* RGB - each value is a pixel, color determined by color_offset, starting from the top-left corner. Sequences shorter than pixel range will be repeated to fill the image. Set color_offset to 0 for grayscale.
 * Angle and Length - draws lines, whose length and angle is determined by the first two values in the sequence and the length/angle_scale multipliers
 * Run and Turn - same as Angle and Length, but a bit different
 * Meander - each value is a pixel that moves in a direction determined by the value, for a length determined by length_scale.
