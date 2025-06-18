@@ -13,6 +13,9 @@ Method - how the sequence should be visualized
 * Angle and Length - draws lines, whose length and angle is determined by the first two values in the sequence and the length/angle_scale multipliers
 * Run and Turn - same as Angle and Length, but a bit different
 * Meander - each value is a pixel that moves in a direction determined by the value, for a length determined by length_scale.
+* cellular_automaton - each value is a cell, starting from the top-left corner and repeating across the width as needed. Each cell's state on the subsequent rows is determined by the rule parameter and the immediate 3 neighbors up-left, up, and up-right.
+***
+Rule - Used for the cellular_automaton method.
 ***
 Color_offset - determines the color of the pixel in RGB
 ***
